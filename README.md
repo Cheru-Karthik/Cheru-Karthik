@@ -9,6 +9,37 @@
 
 </div>
 
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=Cheru-Karthik&label=PROFILE+VIEWS&color=ff2e97&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Cheru-Karthik?label=FOLLOWERS&style=for-the-badge&color=7b2ff7&labelColor=12022b)
+
+</div>
+
+<table>
+<tr>
+<td width="40%">
+<img src="portrait.png" width="100%" alt="Text-art portrait" />
+</td>
+<td width="60%">
+<pre>
+Cheru Karthik S
+--------------------------------------
+Role:      BTech CSE, 2nd year
+Host:      Christ University
+Location:  Hosur, Tamil Nadu
+Focus:     AI-powered applications
+Building:  AI Applications
+Projects:  Human-following robot
+           GPS route finder
+Code:      Python · C · C++ · Java · JS
+Learning:  React · SQL · DSA · ML
+Contact:   cheru1831@gmail.com
+</pre>
+</td>
+</tr>
+</table>
+
 ## 👨‍💻 About Me
 
 I’m a BTech Computer Science student at **Christ University, Bangalore** (2025–2029), based in Hosur, Tamil Nadu. I like building things that solve real-world problems, from AI applications to Arduino robots.
@@ -66,8 +97,6 @@ I’m a BTech Computer Science student at **Christ University, Bangalore** (2025
 <div align="center">
 
 **“My goal is to create technology that solves real-world problems, not just write code!”**
-
-![Profile views](https://komarev.com/ghpvc/?username=Cheru-Karthik&label=Profile%20views&color=2c5364&style=flat-square)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="" />
 
